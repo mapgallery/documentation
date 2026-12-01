@@ -15,6 +15,7 @@ extra:
       link: https://github.com/mapgallery
     - icon: fontawesome/brands/linkedin
       link: https://www.linkedin.com/company/mapgallery
+  noindex: !ENV [DOCS_NOINDEX, false]
   version:
     provider: mike
 extra_css:
@@ -71,6 +72,8 @@ nav:
   - Changelog:
       - changelog/index.md
 plugins:
+  - mike:
+      canonical_version: latest
   - macros:
       include_dir: includes
   - material-plausible
@@ -79,6 +82,7 @@ plugins:
   - tags
 theme:
   name: material
+  custom_dir: overrides
   favicon: assets/favicon.png
   features:
     - content.action.edit
