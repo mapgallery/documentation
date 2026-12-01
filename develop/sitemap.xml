@@ -1,143 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://docs.mapgallery.eu/develop/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/application/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/application/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/questions/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/questions/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/admin/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/admin/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/admin/application/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/admin/application/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/admin/collections/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/admin/collections/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/admin/dashboard/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/admin/dashboard/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/admin/layers/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/admin/layers/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/admin/services/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/admin/services/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/admin/access/groups/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/admin/access/groups/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/admin/access/users/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/admin/access/users/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/admin/options/mapinfo/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/admin/options/mapinfo/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/admin/options/searches/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/admin/options/searches/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/admin/options/spotinfo/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/admin/options/spotinfo/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/admin/options/views/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/admin/options/views/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/changelog/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/changelog/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/changelog/v7/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/changelog/v7/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/extra/changelog/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/extra/changelog/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/extra/geostyler/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/extra/geostyler/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/collections/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/collections/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/draw/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/draw/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/export/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/export/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/favorites/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/favorites/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/layers/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/layers/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/layers/filter/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/layers/filter/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/layers/import/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/layers/import/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/layers/metadata/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/layers/metadata/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/location/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/location/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/location/selection/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/location/selection/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/map/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/map/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/menu/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/menu/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/search/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/search/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/streetview/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/streetview/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
-         <loc>https://docs.mapgallery.eu/develop/manual/troubleshooting/</loc>
-         <lastmod>2026-11-02</lastmod>
+         <loc>https://docs.mapgallery.eu/latest/manual/troubleshooting/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
 </urlset>
