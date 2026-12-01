@@ -5,6 +5,9 @@ on:
     # Sequence of patterns matched against refs/heads
     branches-ignore:
       - 'main'
+      - 'draft/**'
+      - 'gh-pages'
+      - 'gh_pages'
 
 permissions:
   contents: write
@@ -17,7 +20,7 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-python@v4
         with:
-          python-version: 3.10.6
+          python-version: 3.12
       - name: Install Dependencies
         run: |
           pip install -r requirements.txt
@@ -26,4 +29,11 @@ jobs:
           git config --global user.name "Mike"
           git config --global user.email "mike@mapgallery.eu"
       - name: Build Docs Website
-        run: mike deploy --push --update-aliases ${{ github.ref_name }} latest
+        run: |
+          # Alleen de hoogste versie-branch krijgt de alias 'latest'; oudere versies krijgen noindex
+          NEWEST=$(git branch -r --format='%(refname:lstrip=3)' | grep -E '^[0-9]+\.[0-9]+$' | sort -V | tail -1)
+          if [ "$GITHUB_REF_NAME" = "$NEWEST" ]; then
+            mike deploy --push --update-aliases "$GITHUB_REF_NAME" latest
+          else
+            DOCS_NOINDEX=true mike deploy --push "$GITHUB_REF_NAME"
+          fi
