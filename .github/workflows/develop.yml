@@ -23,4 +23,6 @@ jobs:
           git config --global user.name "Mike"
           git config --global user.email "mike@mapgallery.eu"
       - name: Build Docs Website
+        env:
+          DOCS_NOINDEX: "true"
         run: mike deploy --push develop
